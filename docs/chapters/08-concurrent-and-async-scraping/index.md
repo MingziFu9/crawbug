@@ -847,6 +847,22 @@ class AsyncCorpusCrawler:
 
 ---
 
+??? microvideo "思维工具微课｜一秒五十次请求，小网站扛得住吗　2 分 07 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/w2.jpg">
+      <source src="../../assets/video/w2.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：估个数量级。** 什么时候用：开跑之前，没把握的时候。怎么用：先看是几十、几千还是几十万。局限：靠假设，跑起来再看实际。
+
+    **看完选两件做：**
+
+    - 玩一玩：给你的爬虫算一笔账：一共多少次请求、要多久。
+    - 审一审 AI：让 AI 估一个网站一天的访问量，看它的假设对不对。
+    - 想一想自己：你做事前会先估一下量吗。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 6. 本章小结与思考练习
 
 ### 6.1 核心要点回顾

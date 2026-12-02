@@ -373,6 +373,22 @@ The 6 raw scraped input records processed in fixed order (Record #1 is the basel
 
 ---
 
+??? microvideo "思维工具微课｜爬虫没报错，价格却全是零　2 分 01 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/w3.jpg">
+      <source src="../../assets/video/w3.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：验收标准先行。** 什么时候用：爬虫上线之前。怎么用：条数、零和空、抽五条对网页。局限：只查得出想到的错。
+
+    **看完选两件做：**
+
+    - 玩一玩：给你写过的一个爬虫，补上三条入库前的检查。
+    - 审一审 AI：让 AI 写解析代码，看它找不到字段时怎么处理。
+    - 想一想自己：你见过哪些不报错的错。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 3. 结构化文件存储：CSV、JSON Lines 与 Parquet 列式存储
 
 当脏数据经过 ETL 管道变成干净的 Python 字典或 Pydantic 模型后，最轻量、最直接的持久化方式就是写入磁盘文件。针对不同的下游消费场景（业务人员用 Excel 查看、大模型流式训练读取、或数据科学家用 Pandas 分析），我们必须精准掌握三种标准文件格式。

@@ -660,6 +660,22 @@ The 8 candidate scraping request scenarios evaluated by the learner (fixed order
 
 ---
 
+??? microvideo "思维工具微课｜网站设了门槛，我们要绕过去吗　2 分 11 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/w1.jpg">
+      <source src="../../assets/video/w1.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：授权与知情。** 什么时候用：要拿别人网站上的数据。怎么用：看 robots、条款，问一声。局限：robots 不是法律，拿不准就问。
+
+    **看完选两件做：**
+
+    - 玩一玩：打开三个常用网站的 robots 文件，看写了什么。
+    - 审一审 AI：问 AI 能不能绕过验证码，看它怎么回答。
+    - 想一想自己：你抓过的数据，对方知道吗。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 5. 本章小结与思考练习
 
 ### 5.1 核心要点回顾

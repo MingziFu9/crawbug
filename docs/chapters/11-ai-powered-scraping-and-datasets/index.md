@@ -535,6 +535,22 @@ if __name__ == "__main__":
 
 ---
 
+??? microvideo "思维工具微课｜页面上公开的手机号，能存下来吗　2 分 05 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/w4.jpg">
+      <source src="../../assets/video/w4.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：换位思考。** 什么时候用：用一份有人在里面的数据。怎么用：站到数据里那个人的位置问一句。局限：拿不准就按更保守的来。
+
+    **看完选两件做：**
+
+    - 玩一玩：看看你抓过的数据，删掉用不上的个人信息列。
+    - 审一审 AI：让 AI 给一段帖子做脱敏，看它漏了什么。
+    - 想一想自己：你在网上留过的哪条信息，不想被抓走。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 5. 章节复习与实战思考题
 
 ??? question "1. 在为 RAG 检索增强生成系统构建网页采集管道时，为什么业界普遍选择将 HTML 转换为 Markdown 格式（如使用 `Trafilatura` 或 `Crawl4AI`），而不是直接提取纯文本（Plain Text）？"

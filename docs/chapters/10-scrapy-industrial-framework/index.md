@@ -715,6 +715,22 @@ Five production troubleshooting tickets presented in fixed order:
 
 ---
 
+??? microvideo "思维工具微课｜AI 写的爬虫，能直接跑吗　2 分 03 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/w5.jpg">
+      <source src="../../assets/video/w5.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：AI 起草、我来验证。** 什么时候用：让 AI 写的代码要跑之前。怎么用：逐项过一遍：在做什么，伤不伤人。局限：看不懂的代码验证不了。
+
+    **看完选两件做：**
+
+    - 玩一玩：让 AI 写一个爬虫，按今天这四处找一找它的茬。
+    - 审一审 AI：问 AI 为什么这样设置，看它说不说得清。
+    - 想一想自己：你跑过看不懂的代码吗。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 5. 本章小结与思考练习
 
 ### 5.1 核心要点回顾

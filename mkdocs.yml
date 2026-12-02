@@ -6,15 +6,15 @@
 site_name: '网络爬虫技术'
 site_description: '面向高职专科人工智能技术应用专业的交互式智能教材，系统讲授利用网络爬虫采集、解析与存储AI训练数据的原理与工程方法。'
 site_author: 'AI教材编写组'
-site_url: 'https://minssnail.github.io/crawbug/'
+site_url: 'https://mingzifu9.github.io/crawbug/'
 
 # Hooks — runs local Python before/after page processing.
 hooks:
   - plugins/social_override.py
 
 # Repository
-repo_name: 'Minssnail/crawbug'
-repo_url: 'https://github.com/Minssnail/crawbug'
+repo_name: 'MingziFu9/crawbug'
+repo_url: 'https://github.com/MingziFu9/crawbug'
 edit_uri: 'blob/main/docs'
 
 # Copyright
